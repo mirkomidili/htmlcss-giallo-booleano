@@ -1,6 +1,22 @@
 /* Soluzione qui */
 
 
+/* Schermi più grandi*/
+
+@media screen and (min-width: 576px) {
+
+    .social-networks button {
+        flex: 1;
+    }
+
+    .presentation img {
+        float: left;
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+
+}
+
 /* Modalità tablet */
 
 @media screen and (min-width: 768px) {
@@ -92,4 +108,14 @@
         min-width: 0;
     }
 
+    .social-networks .label {
+        display: inline-block;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        text-align: start;
+
+    }
 }
