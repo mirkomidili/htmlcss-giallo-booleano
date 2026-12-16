@@ -22,4 +22,22 @@
         font-size: 2em;
     }
 
+    .well {
+        flex: 1 1 30%;
+    }
+
+    .quick-notes {
+        flex: 2 1 60%;
+    }
+
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 20px;
+    }
+
+    .quick-notes li {
+        width: calc(100% /3 - 40px / 3)
+    }
+
 }
