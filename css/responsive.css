@@ -1,5 +1,8 @@
 /* Soluzione qui */
 
+
+/* Modalità tablet */
+
 @media screen and (min-width: 768px) {
 
 
@@ -42,6 +45,51 @@
 
     .social-networks button {
         flex: 1;
+    }
+
+    .ads {
+        display: block;
+    }
+
+    .presentation img {
+        float: left;
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+}
+
+/* Modalità Desktop */
+
+@media screen and (min-width: 992px) {
+
+    .recipe-name {
+        font-size: 4em;
+    }
+
+    .quick-notes ul {
+        display: block;
+    }
+
+    .quick-notes li {
+        width: auto;
+    }
+
+    .recipe-card {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .recipe-video {
+        flex: 0 0 70%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .recipe-info {
+        display: block;
+        flex: 1;
+        min-width: 0;
     }
 
 }
