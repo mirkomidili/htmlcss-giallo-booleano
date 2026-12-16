@@ -40,4 +40,8 @@
         width: calc(100% /3 - 40px / 3)
     }
 
+    .social-networks button {
+        flex: 1;
+    }
+
 }
