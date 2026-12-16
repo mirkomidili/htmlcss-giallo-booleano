@@ -1,0 +1,21 @@
+/* Soluzione qui */
+
+@media screen and (min-width: 768px) {
+
+
+    #topbar {
+        display: flex;
+        justify-content: left;
+
+    }
+
+    main {
+        padding: 40px;
+
+    }
+
+    .recipe-origin {
+        display: inline-block;
+    }
+
+}
